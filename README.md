@@ -1,4 +1,4 @@
-# HeadTrack+ — integrated health diary (prototype 1)
+# HeadTrack+ — integrated health diary (prototype 1.1)
 
 A separate, local-first progressive web app for iPhone. Apple Watch sleep and MyFitnessPal nutrition are linked to symptom records by Brisbane calendar date. No server, API credentials, trackers, external JavaScript libraries or build steps.
 
@@ -57,3 +57,7 @@ Official references:
 - https://support.myfitnesspal.com/hc/en-us/articles/360032271092-Apple-Health-connection-and-syncing
 - https://support.myfitnesspal.com/hc/en-us/articles/360032273352-Export-your-nutrition-progress-and-exercise-data
 - https://support.apple.com/en-au/guide/iphone/iph5ede58c3d/27/ios/27
+
+## v1.1 — HeadTrack v7 migration fix
+
+For an existing HeadTrack+ deployment, replace the source files in the same repository; do not change the localStorage key or remove the Home Screen app. Export a HeadTrack+ backup first. Reopen online after Pages deploys until the header shows v1.1, then import the original v7 JSON again. The mapper preserves original records, closed episode boundaries, check-in links, custom options and questionnaire responses. Imported questionnaires are visible in history and JSON/CSV exports; they are not editable as structured questionnaires in this release. Original recall responses are not converted into timestamped food exposures or confirmed days. Reimporting uses stable IDs to avoid duplicates. Never upload personal JSON to GitHub.
